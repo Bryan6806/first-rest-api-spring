@@ -1,6 +1,7 @@
 # Product REST API with Spring Boot
 
 Exercise 16, Task 2 (parts A–H): *First two Spring Framework apps*
+
 Vistula University · Java Programming · mgr inż. Dominik Bielecki
 
 ---
